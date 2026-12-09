@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="page.pricing">StreamBox | Precios</title>
+  <link rel="icon" href="../resources/images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../styles/base.css">
+  <link rel="stylesheet" href="../styles/layout.css">
+  <link rel="stylesheet" href="../styles/components.css">
+  <script type="module" src="../scripts/app.js"></script>
+</head>
+<body data-page="pricing" data-root="../">
+  <header class="header">
+    <div class="container header-content">
+      <a class="logo" href="../index.html">Stream<span class="logo-accent">Box</span></a>
+      <nav class="nav">
+        <a class="nav-link" href="../index.html" data-i18n="nav.home">Inicio</a>
+        <a class="nav-link" href="../catalog/index.html" data-i18n="nav.catalog">Catálogo</a>
+        <a class="nav-link active" href="index.html" data-i18n="nav.pricing">Precios</a>
+      </nav>
+      <div class="header-actions">
+        <select class="language-select" id="languageSelect" data-i18n-label="language.label">
+          <option value="es">ES</option>
+          <option value="en">EN</option>
+        </select>
+        <button class="theme-toggle" id="themeToggle" type="button" data-i18n-label="theme.toggle"></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 class="section-title section-title-center" data-i18n="pricing.title">Elige tu plan</h1>
+        <p class="section-subtitle section-subtitle-center" data-i18n="pricing.subtitle">Cancela cuando quieras. Sin permanencia.</p>
+        <div class="plans" id="plansGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="paymentModal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="paymentTitle">
+      <button class="modal-close" type="button" data-close-modal data-i18n-label="payment.close">✕</button>
+      <h2 class="modal-title" id="paymentTitle" data-i18n="payment.title">Pago de la suscripción</h2>
+      <p class="payment-summary" id="paymentSummary"></p>
+
+      <form class="payment-form" id="paymentForm" novalidate>
+        <label class="form-field">
+          <span class="form-label" data-i18n="payment.holder">Titular de la tarjeta</span>
+          <input class="form-input" type="text" name="holder" autocomplete="off">
+        </label>
+        <label class="form-field">
+          <span class="form-label" data-i18n="payment.cardNumber">Número de tarjeta</span>
+          <input class="form-input" type="text" name="cardNumber" inputmode="numeric" maxlength="19" placeholder="0000 0000 0000 0000" autocomplete="off">
+        </label>
+        <div class="form-row">
+          <label class="form-field">
+            <span class="form-label" data-i18n="payment.expiry">Caducidad (MM/AA)</span>
+            <input class="form-input" type="text" name="expiry" inputmode="numeric" maxlength="5" placeholder="MM/AA" autocomplete="off">
+          </label>
+          <label class="form-field">
+            <span class="form-label" data-i18n="payment.cvv">CVV</span>
+            <input class="form-input" type="password" name="cvv" inputmode="numeric" maxlength="3" placeholder="123" autocomplete="off">
+          </label>
+        </div>
+        <ul class="form-errors" id="paymentErrors"></ul>
+        <div class="modal-actions">
+          <button class="button button-secondary" type="button" data-close-modal data-i18n="payment.cancel">Cancelar</button>
+          <button class="button" type="submit" id="paymentSubmit" data-i18n="payment.pay">Pagar</button>
+        </div>
+      </form>
+
+      <div class="payment-success" id="paymentSuccess" hidden>
+        <p class="success-icon">✓</p>
+        <p class="success-text" id="paymentSuccessText"></p>
+        <button class="button" type="button" data-close-modal data-i18n="payment.done">Aceptar</button>
+      </div>
+
+      <p class="payment-notice" data-i18n="payment.notice">Simulación: no se realiza ningún cargo real.</p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© 2026 StreamBox. <span data-i18n="footer.rights">Todos los derechos reservados.</span></p>
+    </div>
+  </footer>
+</body>
+</html>

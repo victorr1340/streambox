@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="page.home">StreamBox | Inicio</title>
+  <link rel="icon" href="resources/images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/layout.css">
+  <link rel="stylesheet" href="styles/components.css">
+  <script type="module" src="scripts/app.js"></script>
+</head>
+<body data-page="home" data-root="">
+  <header class="header">
+    <div class="container header-content">
+      <a class="logo" href="index.html">Stream<span class="logo-accent">Box</span></a>
+      <nav class="nav">
+        <a class="nav-link active" href="index.html" data-i18n="nav.home">Inicio</a>
+        <a class="nav-link" href="catalog/index.html" data-i18n="nav.catalog">Catálogo</a>
+        <a class="nav-link" href="pricing/index.html" data-i18n="nav.pricing">Precios</a>
+      </nav>
+      <div class="header-actions">
+        <select class="language-select" id="languageSelect" data-i18n-label="language.label">
+          <option value="es">ES</option>
+          <option value="en">EN</option>
+        </select>
+        <button class="theme-toggle" id="themeToggle" type="button" data-i18n-label="theme.toggle"></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <h1 class="hero-title" data-i18n="home.heroTitle">Películas, series y videojuegos en un solo lugar</h1>
+        <p class="hero-text" data-i18n="home.heroText">Disfruta de todo el catálogo de StreamBox sin anuncios y en cualquier dispositivo.</p>
+        <div class="hero-actions">
+          <a class="button" href="pricing/index.html" data-i18n="home.ctaPricing">Ver planes</a>
+          <a class="button button-secondary" href="catalog/index.html" data-i18n="home.ctaCatalog">Explorar catálogo</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="home.featured">Destacados</h2>
+        <p class="section-subtitle" data-i18n="home.featuredText">Lo más visto esta semana</p>
+        <div class="grid" id="featuredGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="section-title" data-i18n="home.benefitsTitle">¿Por qué StreamBox?</h2>
+        <div class="benefits">
+          <article class="benefit">
+            <h3 class="benefit-title" data-i18n="home.benefitOneTitle">Sin anuncios</h3>
+            <p class="benefit-text" data-i18n="home.benefitOneText">Todo el contenido sin interrupciones.</p>
+          </article>
+          <article class="benefit">
+            <h3 class="benefit-title" data-i18n="home.benefitTwoTitle">Todo en uno</h3>
+            <p class="benefit-text" data-i18n="home.benefitTwoText">Cine, series y juegos con una sola suscripción.</p>
+          </article>
+          <article class="benefit">
+            <h3 class="benefit-title" data-i18n="home.benefitThreeTitle">Sin permanencia</h3>
+            <p class="benefit-text" data-i18n="home.benefitThreeText">Cambia de plan o cancela cuando quieras.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© 2026 StreamBox. <span data-i18n="footer.rights">Todos los derechos reservados.</span></p>
+    </div>
+  </footer>
+</body>
+</html>

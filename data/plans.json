@@ -1,0 +1,32 @@
+[
+  {
+    "id": "basic",
+    "name": { "es": "Básico", "en": "Basic" },
+    "price": 7.99,
+    "highlighted": false,
+    "features": {
+      "es": ["Calidad HD", "1 pantalla a la vez", "Películas y series"],
+      "en": ["HD quality", "1 screen at a time", "Movies and series"]
+    }
+  },
+  {
+    "id": "standard",
+    "name": { "es": "Estándar", "en": "Standard" },
+    "price": 12.99,
+    "highlighted": true,
+    "features": {
+      "es": ["Calidad Full HD", "2 pantallas a la vez", "Películas y series", "Descargas sin conexión"],
+      "en": ["Full HD quality", "2 screens at a time", "Movies and series", "Offline downloads"]
+    }
+  },
+  {
+    "id": "premium",
+    "name": { "es": "Premium", "en": "Premium" },
+    "price": 17.99,
+    "highlighted": false,
+    "features": {
+      "es": ["Calidad 4K + HDR", "4 pantallas a la vez", "Películas y series", "Videojuegos incluidos"],
+      "en": ["4K + HDR quality", "4 screens at a time", "Movies and series", "Video games included"]
+    }
+  }
+]

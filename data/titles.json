@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "type": "movie",
+    "title": { "es": "Horizonte Rojo", "en": "Red Horizon" },
+    "description": {
+      "es": "Una piloto de pruebas descubre una señal desconocida en los límites de la atmósfera.",
+      "en": "A test pilot discovers an unknown signal at the edge of the atmosphere."
+    },
+    "genre": { "es": "Ciencia ficción", "en": "Science fiction" },
+    "year": 2025,
+    "rating": 8.4,
+    "image": "resources/images/red-horizon.svg",
+    "featured": true,
+    "duration": 124
+  },
+  {
+    "id": 2,
+    "type": "movie",
+    "title": { "es": "La Última Estación", "en": "The Last Station" },
+    "description": {
+      "es": "Un tren nocturno, siete pasajeros y un secreto que nadie quiere contar.",
+      "en": "A night train, seven passengers and a secret nobody wants to tell."
+    },
+    "genre": { "es": "Suspense", "en": "Thriller" },
+    "year": 2024,
+    "rating": 7.9,
+    "image": "resources/images/last-station.svg",
+    "featured": false,
+    "duration": 108
+  },
+  {
+    "id": 3,
+    "type": "movie",
+    "title": { "es": "Ecos del Océano", "en": "Ocean Echoes" },
+    "description": {
+      "es": "Un documental que sigue a una familia de ballenas a lo largo de un año.",
+      "en": "A documentary following a family of whales over the course of a year."
+    },
+    "genre": { "es": "Documental", "en": "Documentary" },
+    "year": 2026,
+    "rating": 8.8,
+    "image": "resources/images/ocean-echoes.svg",
+    "featured": false,
+    "duration": 92
+  },
+  {
+    "id": 4,
+    "type": "series",
+    "title": { "es": "Código Nocturno", "en": "Night Code" },
+    "description": {
+      "es": "Un grupo de programadores trabaja de noche para frenar un ataque informático global.",
+      "en": "A team of programmers works at night to stop a global cyberattack."
+    },
+    "genre": { "es": "Tecnología", "en": "Tech drama" },
+    "year": 2025,
+    "rating": 8.6,
+    "image": "resources/images/night-code.svg",
+    "featured": true,
+    "seasons": 3
+  },
+  {
+    "id": 5,
+    "type": "series",
+    "title": { "es": "Reino de Ceniza", "en": "Kingdom of Ash" },
+    "description": {
+      "es": "Tres familias luchan por el trono de un reino arrasado por la guerra.",
+      "en": "Three families fight for the throne of a war-torn kingdom."
+    },
+    "genre": { "es": "Fantasía", "en": "Fantasy" },
+    "year": 2023,
+    "rating": 8.1,
+    "image": "resources/images/kingdom-of-ash.svg",
+    "featured": false,
+    "seasons": 4
+  },
+  {
+    "id": 6,
+    "type": "series",
+    "title": { "es": "Ciudad Neón", "en": "Neon City" },
+    "description": {
+      "es": "Una detective investiga desapariciones en una ciudad que nunca duerme.",
+      "en": "A detective investigates disappearances in a city that never sleeps."
+    },
+    "genre": { "es": "Policíaca", "en": "Crime" },
+    "year": 2026,
+    "rating": 7.7,
+    "image": "resources/images/neon-city.svg",
+    "featured": false,
+    "seasons": 1
+  },
+  {
+    "id": 7,
+    "type": "game",
+    "title": { "es": "Pixel Quest", "en": "Pixel Quest" },
+    "description": {
+      "es": "Aventura retro de plataformas con más de cien niveles para explorar.",
+      "en": "Retro platform adventure with more than a hundred levels to explore."
+    },
+    "genre": { "es": "Plataformas", "en": "Platformer" },
+    "year": 2024,
+    "rating": 8.3,
+    "image": "resources/images/pixel-quest.svg",
+    "featured": true,
+    "platforms": ["PC", "Switch"]
+  },
+  {
+    "id": 8,
+    "type": "game",
+    "title": { "es": "Galaxy Drift", "en": "Galaxy Drift" },
+    "description": {
+      "es": "Carreras espaciales a toda velocidad entre planetas y cinturones de asteroides.",
+      "en": "High-speed space racing between planets and asteroid belts."
+    },
+    "genre": { "es": "Carreras", "en": "Racing" },
+    "year": 2025,
+    "rating": 7.8,
+    "image": "resources/images/galaxy-drift.svg",
+    "featured": false,
+    "platforms": ["PC", "PS5", "Xbox"]
+  },
+  {
+    "id": 9,
+    "type": "game",
+    "title": { "es": "Shadow Arena", "en": "Shadow Arena" },
+    "description": {
+      "es": "Combates en línea por equipos con héroes de habilidades únicas.",
+      "en": "Online team battles with heroes that have unique abilities."
+    },
+    "genre": { "es": "Acción", "en": "Action" },
+    "year": 2026,
+    "rating": 8.0,
+    "image": "resources/images/shadow-arena.svg",
+    "featured": false,
+    "platforms": ["PC", "PS5"]
+  }
+]
